@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Shruti! 👋
 
-<!--
-**Shrutikpandey/Shrutikpandey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring **Data Analyst** passionate about uncovering stories hidden within raw data. I enjoy the puzzle of data cleaning and the art of creating impactful visualizations.
 
-Here are some ideas to get you started:
+### 🛠️ My Toolbox
+- **Data Analysis:** Python, SQL, Excel
+- **Visualization:** Power BI (DAX, Power Query)
+- **Currently Learning:** Advanced Statistical Modeling & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🏏 Featured Projects
+- **IPL Analytics Dashboard:** (Work in Progress) - A deep dive into player performance and match trends using Power BI.
+- *More projects coming soon as I refresh my portfolio!*
+
+### 📬 Connect with me:
+- [LinkedIn](https://linkedin.com/in/shrutikumaripandey)
+- [Portfolio Website] (Coming Soon!)
+
+---
+*"In God we trust, all others must bring data."*
